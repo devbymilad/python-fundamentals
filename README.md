@@ -23,6 +23,12 @@ This repository documents my structured journey through Python programming, comp
 
 It serves as a foundation for my future studies in Machine Learning, Artificial Intelligence, and intelligent computational systems.
 
+[Student Information System](../student_information.py)
+
+The program collects the student's name, age, and GPA. It shows
+their age next year, whether they passed (GPA of 18 or higher),
+and their expected graduation age (current age plus three years).
+
 ## Learning Objectives
 
 - Develop a strong foundation in Python programming.
